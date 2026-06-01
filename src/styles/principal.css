@@ -1,0 +1,245 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Times New Roman", Times, serif;
+  background-color: #f4ece1;
+}
+.divNav {
+  display: flex;
+  background-color: #590b15;
+  height: 80px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  border-bottom: 3px solid #e2a20d;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+.divLogo {
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+.divLogo h2 {
+  color: #fcebbb;
+  margin-left: 15px;
+  letter-spacing: 2px;
+  font-size: 35px;
+}
+.divLogo img {
+  background-color: #e2a20d;
+  max-height: 80px;
+  width: auto;
+  object-fit: contain;
+}
+.navBotoes {
+  display: flex;
+  gap: 30px;
+}
+.navBotoes button {
+  background-color: #f1ad0f;
+  color: white;
+  border: 1px solid #6b0d1a;
+  border-radius: 20px;
+  padding: 12px 35px;
+  font-size: 18px;
+  font-family: inherit;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.navBotoes button:hover {
+  background-color: #ffb710;
+  border-color: #6b0d1a;
+  transform: translateY(-2px);
+}
+.navBotoes .btnSair {
+  background-color: #b30000;
+  color: white;
+  border-color: #7a0000;
+}
+.navBotoes .btnSair:hover {
+  background-color: #c10000;
+  border-color: #cc0000;
+}
+
+.dashboard {
+  display: flex;
+  gap: 40px;
+  padding: 40px;
+  height: calc(100vh - 80px);
+  box-sizing: border-box;
+}
+.fichas,
+.sessões {
+  flex: 1;
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  overflow-y: auto;
+}
+.fichas h3,
+.sessões h3 {
+  margin-top: 0;
+  color: #590b15;
+  border-bottom: 2px solid #e2a20d;
+  padding-bottom: 10px;
+}
+.card-personagem {
+  display: flex;
+  align-items: center;
+  margin-bottom: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.15));
+}
+.card-personagem:hover {
+  transform: translateX(10px) scale(1.02);
+  filter: drop-shadow(0 6px 12px rgba(89, 11, 21, 0.4));
+}
+.card-avatar {
+  width: 120px;
+  height: 120px;
+  flex-shrink: 0;
+  z-index: 2;
+  border: 3px solid #e2a20d;
+  border-radius: 2px;
+  background-color: #e2a20d;
+  overflow: hidden;
+}
+.card-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.card-info {
+  flex: 1;
+  height: 100px;
+  background-color: #e2a20d;
+  display: flex;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+  margin-left: -15px;
+  padding: 0 60px 0 30px;
+  clip-path: polygon(0 0, 100% 0, 92% 100%, 0 100%);
+}
+.card-info::before {
+  content: "";
+  position: absolute;
+  top: 2px;
+  bottom: 2px;
+  right: 2px;
+  left: 0;
+  background-color: #ffffff;
+  clip-path: polygon(0 0, 100% 0, 92% 100%, 0 100%);
+  z-index: -1;
+}
+.btn-pdf {
+  color: #b30000;
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  background-color: transparent;
+  border: 2px solid #b30000;
+  border-radius: 5px;
+  padding: 5px 12px;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+  z-index: 3;
+}
+.btn-pdf:hover {
+  background-color: #b30000;
+  color: white;
+}
+.textos-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+.nome-personagem {
+  font-size: 26px;
+  font-weight: bold;
+  color: black;
+  margin: 0 0 8px 0;
+  text-align: left;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.detalhes-base {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+  color: black;
+  font-weight: bold;
+  font-size: 15px;
+}
+.vida-valor {
+  color: #b30000;
+}
+.card-sessao {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fcfcfc;
+  border: 1px solid lightgray;
+  border-left: 6px solid #e2a20d;
+  border-radius: 6px;
+  padding: 15px 20px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  transition: all 0.2s ease;
+}
+.card-sessao:hover {
+  transform: translateX(5px);
+  border-left-color: #590b15;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.info-sessao {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.nome-sessao {
+  margin: 0;
+  font-size: 20px;
+  font-weight: bold;
+  color: black;
+}
+.badge-mestre {
+  align-self: flex-start;
+  background-color: #e2a20d;
+  color: black;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 4px 10px;
+  border-radius: 4px;
+}
+.badge-jogador {
+  align-self: flex-start;
+  background-color: #590b15;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 4px 10px;
+  border-radius: 4px;
+}
+.btn-acessar {
+  background-color: transparent;
+  color: #b30000;
+  border: 2px solid #b30000;
+  border-radius: 5px;
+  padding: 8px 18px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.btn-acessar:hover {
+  background-color: #b30000;
+  color: white;
+}
